@@ -1,6 +1,6 @@
-# SerendipityNZ
+# [SerendipityNZ](https://serendipitynz.com/)
 
-[Official website](https://serendipitynz.com/)
+We develop and design web applications, mobile applications and desktop applications.
 
 ## Selected projects
 
